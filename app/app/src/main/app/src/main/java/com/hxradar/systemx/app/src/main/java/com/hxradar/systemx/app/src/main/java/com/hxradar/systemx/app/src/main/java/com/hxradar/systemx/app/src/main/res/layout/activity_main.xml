@@ -14,6 +14,8 @@
         android:padding="12dp"
         android:gravity="center_horizontal">
 
+        <!-- TITLE -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -35,6 +37,8 @@
             android:gravity="center"
             android:padding="10dp"
             android:background="#101D12"/>
+
+        <!-- BLUETOOTH CONTROL -->
 
         <TextView
             android:layout_width="match_parent"
@@ -85,6 +89,8 @@
                 android:text="DEVICES"/>
         </LinearLayout>
 
+        <!-- RADAR DISPLAY -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -100,6 +106,8 @@
             android:layout_height="310dp"
             android:background="#001A08"
             android:padding="5dp"/>
+
+        <!-- RADAR OPERATIONS -->
 
         <TextView
             android:layout_width="match_parent"
@@ -133,6 +141,43 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="SCAN ALL DIRECTIONS"/>
+
+        <!-- ADDITIONAL MODES -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SYSTEM MODES"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/airForceMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AIR FORCE MODE"/>
+
+        <Button
+            android:id="@+id/thermalMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THERMAL MODE"/>
+
+        <Button
+            android:id="@+id/roboticMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ROBOTIC MODE"/>
+
+        <Button
+            android:id="@+id/normalMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NORMAL MODE"/>
+
+        <!-- MANUAL DIRECTION CONTROL -->
 
         <TextView
             android:layout_width="match_parent"
@@ -170,6 +215,8 @@
                 android:text="RIGHT"/>
         </LinearLayout>
 
+        <!-- BUZZER CONTROL -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -198,6 +245,8 @@
                 android:layout_weight="1"
                 android:text="BUZZER OFF"/>
         </LinearLayout>
+
+        <!-- VOICE AND SPEAKER -->
 
         <TextView
             android:layout_width="match_parent"
@@ -261,6 +310,8 @@
                 android:text="STOP VOICE"/>
         </LinearLayout>
 
+        <!-- LED CONTROL -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -294,6 +345,8 @@
             android:layout_height="wrap_content"
             android:text="ALL LED OFF"/>
 
+        <!-- STATUS AND LOG -->
+
         <Button
             android:id="@+id/requestStatus"
             android:layout_width="match_parent"
@@ -305,6 +358,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="COMMAND LOG"/>
+
+        <!-- BOTTOM OPTIONS -->
 
         <Button
             android:id="@+id/commandMap"
@@ -325,4 +380,5 @@
             android:text="HELP"/>
 
     </LinearLayout>
+
 </ScrollView>
