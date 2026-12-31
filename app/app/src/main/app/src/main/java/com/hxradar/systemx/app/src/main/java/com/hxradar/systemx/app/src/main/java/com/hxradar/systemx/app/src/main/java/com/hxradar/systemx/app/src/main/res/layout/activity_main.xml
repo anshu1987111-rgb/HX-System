@@ -1,0 +1,328 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#020804"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HX RADAR SYSTEM X"
+            android:textColor="#39FF14"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp"
+            android:letterSpacing="0.08"/>
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RADAR OFFLINE | HC-05"
+            android:textColor="#FF3333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="#101D12"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BLUETOOTH CONTROL"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/connect"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="CONNECT"/>
+
+            <Button
+                android:id="@+id/disconnect"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="DISCONNECT"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/reconnect"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="RECONNECT"/>
+
+            <Button
+                android:id="@+id/devices"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="DEVICES"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RADAR SCANNER"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <FrameLayout
+            android:id="@+id/radarContainer"
+            android:layout_width="match_parent"
+            android:layout_height="310dp"
+            android:background="#001A08"
+            android:padding="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RADAR OPERATIONS"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/autoStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AUTO START"/>
+
+        <Button
+            android:id="@+id/stopRadar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STOP RADAR"/>
+
+        <Button
+            android:id="@+id/manualMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MANUAL MODE"/>
+
+        <Button
+            android:id="@+id/scanAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SCAN ALL DIRECTIONS"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MANUAL DIRECTION CONTROL"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/left"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="LEFT"/>
+
+            <Button
+                android:id="@+id/centre"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="CENTRE"/>
+
+            <Button
+                android:id="@+id/right"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="RIGHT"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BUZZER CONTROL"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/buzzerOn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="BUZZER ON"/>
+
+            <Button
+                android:id="@+id/buzzerOff"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="BUZZER OFF"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VOICE &amp; SPEAKER CONTROL"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/speakerOn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SPEAKER ON"/>
+
+            <Button
+                android:id="@+id/speakerOff"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SPEAKER OFF"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/voiceText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Type announcement..."
+            android:textColor="#39FF14"
+            android:textColorHint="#7EAA86"
+            android:backgroundTint="#39FF14"
+            android:padding="12dp"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:gravity="top|start"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/playVoice"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="PLAY VOICE"/>
+
+            <Button
+                android:id="@+id/stopVoice"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="STOP VOICE"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LED CONTROL"
+            android:textColor="#39FF14"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/yellowLed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YELLOW LED ON"/>
+
+        <Button
+            android:id="@+id/redLed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RED LED ON"/>
+
+        <Button
+            android:id="@+id/greenLed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GREEN LED ON"/>
+
+        <Button
+            android:id="@+id/allLedOff"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ALL LED OFF"/>
+
+        <Button
+            android:id="@+id/requestStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REQUEST STATUS"/>
+
+        <Button
+            android:id="@+id/commandLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="COMMAND LOG"/>
+
+        <Button
+            android:id="@+id/commandMap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="COMMAND MAP"/>
+
+        <Button
+            android:id="@+id/arduinoSketch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ARDUINO SKETCH"/>
+
+        <Button
+            android:id="@+id/help"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HELP"/>
+
+    </LinearLayout>
+</ScrollView>
